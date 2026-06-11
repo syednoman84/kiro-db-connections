@@ -1,0 +1,44 @@
+{
+  "vault_role": "replace-with-your-value",
+
+  "environments": {
+    "preview": {
+      "vault_addr": "replace-with-your-value",
+      "db_host": "replace-with-your-value",
+      "db_port": "replace-with-your-value"
+    },
+    "uat": {
+      "vault_addr": "replace-with-your-value",
+      "db_host": "replace-with-your-value",
+      "db_port": "replace-with-your-value"
+    },
+    "production": {
+      "vault_addr": "replace-with-your-value",
+      "db_host": "replace-with-your-value",
+      "db_port": "replace-with-your-value"
+    }
+  },
+
+  "services": {
+    "dmx": {
+      "vault_db_role": "odx-dmx-db",
+      "db_name": "dmx",
+      "schema_description": "Each tenant is a schema inside the dmx database (e.g. t1, t2). Tables live directly inside tenant schemas: t1.decision, t1.users, etc."
+    },
+    "servicing-account": {
+      "vault_db_role": "odx-servicing-account-db",
+      "db_name": "servicing_account",
+      "schema_description": "Each tenant is a schema inside the servicing account database. Tables live inside tenant schemas."
+    },
+    "platform-integrator": {
+      "vault_db_role": "odx-platform-integrator-db",
+      "db_name": "platform_integrator",
+      "schema_description": "Each tenant is a schema inside the platform integrator database."
+    },
+    "config-service": {
+      "vault_db_role": "odx-config-service-db",
+      "db_name": "config_service",
+      "schema_description": "Each tenant is a schema inside the config_service database."
+    }
+  }
+}
